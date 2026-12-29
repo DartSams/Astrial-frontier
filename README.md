@@ -4,9 +4,7 @@
 
 ### Drop in. Break the Knight. Get out with the haul.
 
-![Astral Frontier hero key art — AI concept art](thumbnails/00-hero-banner.jpg)
-
-*AI concept art — an illustration of the game's vision, not an in-game screenshot.*
+![Astral Frontier banner — the Ascendant Knight](thumbnails/00-hero-banner.jpg)
 
 **Unity 6000.0.55f1** · **Universal Render Pipeline 17.0.4** · **Single-player PvE** · **Playable prototype**
 
@@ -20,9 +18,9 @@ Resonance storms shattered a chain of moons into drifting islands. You are an **
 
 Astral Frontier combines the space fantasy, gunplay, and Supers of **Destiny**, the monster-part hunting of **Monster Hunter: World**, and the tension of PvE extraction like **The Division**, with dungeon-crawler exploration, risk-and-reward gambling, and Hunter, Assassin, and Mage builds. Its world leans toward monumental, weathered ruins, and its menus and menu music take cues from **Persona**.
 
-![A hunter casts a black hole into an enemy swarm — AI concept art](thumbnails/02-black-hole-concept.jpg)
+![A hunter leaps and casts a Nova Bomb at a group of enemies](thumbnails/02-nova-bomb.jpg)
 
-*AI concept art — Nova Bomb.*
+*Nova Bomb.*
 
 ## Features
 
@@ -63,12 +61,12 @@ flowchart LR
 
 <table>
   <tr>
-    <td width="50%"><img src="thumbnails/04-boss-part-break-concept.jpg" alt="Breaking a boss armor part — AI concept art"></td>
-    <td width="50%"><img src="thumbnails/03-extraction-beacon-concept.jpg" alt="Fighting beside a golden extraction beacon — AI concept art"></td>
+    <td width="50%"><img src="thumbnails/04-part-break.jpg" alt="The Ascendant Knight's cleaver breaks into shards"></td>
+    <td width="50%"><img src="thumbnails/03-extraction.jpg" alt="Three hunters walk toward the golden extraction beacon"></td>
   </tr>
   <tr>
-    <td align="center"><em>AI concept art — breaking boss armor</em></td>
-    <td align="center"><em>AI concept art — extraction under the golden beacon</em></td>
+    <td align="center"><em>Breaking the Ascendant Knight's cleaver</em></td>
+    <td align="center"><em>Extraction under the golden beacon</em></td>
   </tr>
 </table>
 
@@ -82,7 +80,7 @@ flowchart LR
 | **Cabal Solar Juggernaut** (Solar Brute) | Heavy bruiser | A massive armored brute that resists knockback and unleashes a telegraphed molten ground slam. |
 | **Ascendant Knight** (Boss) | Apex boss | A towering Hive knight with glowing green soulfire and a huge sword. Uses close-range cleaves and area slams, and has four breakable parts. |
 
-All five enemies use 12-bone skeletons driven by procedural animations for alternating-leg walking, attacks, hit reactions, and death. The Ascendant Knight, Fallen, Hive, and Vex models were generated with **Voidless**; the Cabal Juggernaut was built in **Blender**.
+All five enemies use 12-bone skeletons driven by procedural animations for alternating-leg walking, attacks, hit reactions, and death. The Ascendant Knight, Fallen, Hive, and Vex models were made with **Voidless**; the Cabal Juggernaut was built in **Blender**.
 
 ## Controls
 
@@ -118,11 +116,11 @@ All five enemies use 12-bone skeletons driven by procedural animations for alter
 
 These are actual renders of the game's 3D assets made in Blender. They are asset previews, not Unity gameplay screenshots.
 
-**Ascendant Knight — AI-generated 3D model, cleaned up and rendered in Blender**
+**Ascendant Knight — 3D model cleaned up and rendered in Blender**
 
 ![Blender render of the Ascendant Knight](thumbnails/05-blender-ascendant-knight.jpg)
 
-**Fallen, Hive, and Vex patrol enemies — AI-generated 3D models rendered in Blender**
+**Fallen, Hive, and Vex patrol enemies — 3D models rendered in Blender**
 
 ![Blender render of the Fallen, Hive, and Vex enemies](thumbnails/06-blender-patrol-enemies.jpg)
 
@@ -152,7 +150,7 @@ These are actual renders of the game's 3D assets made in Blender. They are asset
 | Gameplay | Runtime procedural world generation, skeletal animation driven from code, legacy Unity Input Manager |
 | UI | Custom-themed Unity IMGUI |
 | 3D pipeline | **Blender** for environment, weapon, and character assets, enemy rigging, and FBX export |
-| AI 3D models | **Voidless** for the Ascendant Knight, Fallen, Hive, and Vex enemies (2048×2048 albedo textures plus emission maps) |
+| Enemy 3D models | **Voidless** for the Ascendant Knight, Fallen, Hive, and Vex enemies (2048×2048 albedo textures plus emission maps) |
 | Audio | Custom synthesized music and sound effects, adaptive crossfading audio director |
 
 ## Getting Started
@@ -199,7 +197,7 @@ Astrial-frontier/
 │       ├── Scripts/                   # Gameplay, AI, animation, UI, audio, and world systems
 │       ├── Shaders/                   # Custom cel shader and skybox
 │       └── Textures/                  # Additional environment textures
-├── thumbnails/                        # README concept art and Blender renders
+├── thumbnails/                        # README posters and Blender renders
 ├── GAME_DESIGN_DOC.md                 # Earlier design document (some details are outdated)
 └── README.md
 ```
@@ -219,8 +217,7 @@ Astrial-frontier/
 ## Credits and Inspirations
 
 - **Astral Frontier** was created by [DartSams](https://github.com/DartSams).
-- **3D modeling and rigging:** Blender. Four enemy models were generated with **Voidless** and finished in Blender.
-- **Concept art:** the hero banner and the Nova Bomb, boss armor, and extraction illustrations are AI-generated concept art.
+- **3D modeling and rigging:** Blender. Four enemy models were created with **Voidless** and finished in Blender.
 - **Music and sound:** custom procedurally synthesized audio created for this project.
 - **Inspirations:** Destiny (Bungie), Monster Hunter: World (Capcom), Tom Clancy's The Division (Ubisoft), Elden Ring (FromSoftware), and Persona (Atlus). Astral Frontier is an independent fan-inspired project and is not affiliated with or endorsed by any of these companies.
 
