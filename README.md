@@ -4,7 +4,7 @@
 
 ### Drop in. Break the Knight. Get out with the haul.
 
-![Astral Frontier hero key art — AI concept art](thumbnails/01-hero-banner-concept.jpg)
+![Astral Frontier hero key art — AI concept art](thumbnails/00-hero-banner.jpg)
 
 *AI concept art — an illustration of the game's vision, not an in-game screenshot.*
 
